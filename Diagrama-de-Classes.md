@@ -1,0 +1,1 @@
+O diagrama de classes desenvolvido em Astah se encontra [aqui](https://github.com/ESEGroup/Bolivia/blob/master/DocumentaçãoProjeto/DiagramaDeClasses.asta).
