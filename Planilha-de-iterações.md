@@ -1,0 +1,1 @@
+A planilha eletrônica de iterações pode ser encontrada [aqui](https://github.com/ESEGroup/Bolivia/blob/master/DocumentaçãoProjeto/Planilha.xlsx).
