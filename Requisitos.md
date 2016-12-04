@@ -1,1 +1,1 @@
-A documentação de Requisitos pode ser vista aqui: <https://github.com/ESEGroup/Bolivia/blob/master/DocumentaçãoProjeto/ListaRequisitos_Template.pdf>
+A documentação de Requisitos pode ser vista aqui: [Requisitos](https://github.com/ESEGroup/Bolivia/blob/1c39efff3c11ee48cfc7951e4cbfefe7f0ddc6ef/DocumentaçãoProjeto/TemplateExemplo_LISTA-REQUISITOS_revisao-3-12.docx.pdf)
