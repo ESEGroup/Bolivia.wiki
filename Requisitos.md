@@ -1,1 +1,1 @@
-A documentação de Requisitos pode ser vista aqui: [Requisitos](https://github.com/ESEGroup/Bolivia/blob/1c39efff3c11ee48cfc7951e4cbfefe7f0ddc6ef/DocumentaçãoProjeto/TemplateExemplo_LISTA-REQUISITOS_revisao-3-12.docx.pdf)
+A documentação de Requisitos pode ser vista aqui: [Documentação de Requisitos](https://docs.google.com/a/poli.ufrj.br/document/d/1dFGURyn3T4ONbS-TN5aXT2wzdBKPt5dLykM5r5oMxuE/edit?usp=sharing)
