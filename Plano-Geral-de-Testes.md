@@ -1,1 +1,1 @@
-O Plano Geral de Testes pode ser consultado [aqui](https://github.com/ESEGroup/Bolivia/blob/novo-master/DocumentaçãoProjeto/Template_para_Plano_de_Testes_drive.docx.pdf).
+O Plano Geral de Testes pode ser consultado [aqui](https://docs.google.com/document/d/1uIq3ZLRt9BfvPNjyItXO_LYM3_70EAISIlTEUzt9yUY/edit#).
